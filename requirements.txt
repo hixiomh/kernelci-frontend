@@ -1,7 +1,7 @@
 werkzeug==0.16
 Flask-Cache
 Flask-WTF==0.11
-Flask==1.0
+Flask==3.1.3
 redis==2.10.5
 requests
 pymongo==3.9.0
